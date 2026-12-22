@@ -1,0 +1,5 @@
+# The Sapphire Roost — A Trial of Trust
+
+Book 3 of 6 in The Sapphire Roost. In dragon sanctuary, a healer and a skeptical keeper confront sick hatchlings. Fracture: incompatible loyalties and the consequences of control threaten the relationship.
+
+Target length: 80,000–120,000 words. Adult English-language romantasy.
